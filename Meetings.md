@@ -61,6 +61,7 @@ convert CT dataset to matrix of features.
 
 **6.1.2017**  
 AWS instance, TensorFlow learning.
+We found a solution for our problem since 16.12.2016 meeting. We are going to use [p2.xlarge AWS instance](https://aws.amazon.com/ec2/instance-types/p2/), which have one NVIDIA K80 GPU.  
 
 **13.1.2017**  
 Prototype report, prototype video, data preparation function characterization.
