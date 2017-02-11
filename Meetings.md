@@ -1,5 +1,3 @@
-Summary of meetings
-
 **4.11.2016**  
 Environment installation, proposal report writing.
 We focused in how to install and use TensorFlow in Linux and Windows. Anaconda 2 (Python 2.7) is used in Linux and Anaconda 3 (Python 3.5) is used in Windows.  
